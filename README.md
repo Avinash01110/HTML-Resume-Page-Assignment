@@ -4,7 +4,7 @@ A clean, single-page resume implemented **only in HTML**, matching a simple resu
 header/name, about, skills, experience (table), projects, education (table), and contact.
 
 ## Demo
-- Live (GitHub Pages): https://<your-username>.github.io/html-resume-no-css/
+- Live (GitHub Pages): [https://<your-username>.github.io/html-resume-no-css/](https://avinash01110.github.io/HTML-Resume-Page-Assignment/)
 - Screenshots:
 
 ![alt text](image.png)
